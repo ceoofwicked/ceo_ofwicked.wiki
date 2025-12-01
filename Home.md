@@ -1,1 +1,1 @@
-                                           ' **DAMN IT, VALENTINO** !!!! '
+ echo "# ceo_ofwicked" >> SERA                                          ' **DAMN IT, VALENTINO** !!!! '

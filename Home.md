@@ -1,2 +1,19 @@
-                         ' **DAMN IT, VALENTINO** !!!! '
-    ![vel](https://tse2.mm.bing.net/th/id/OIP.bJ54vqu-HGsxo1PHNeEQ1QAAAA?rs=1&pid=ImgDetMain&o=7&rm=3)
+          
+
+
+
+   * * <img width="210" height="210" alt="image" src="https://github.com/user-attachments/assets/1bd5a2f6-97e4-4325-bd83-671ffa700c72" />    
+
+       _" I fell in love with a war and nobody told me it ended "_ 
+
+
+
+
+info - 
+
+age ; minor 
+
+pronouns ; they / it 
+
+others ;
+I have ADHD and dyslexia 
